@@ -2,6 +2,19 @@
   "format": 1,
   "news": [
     {
+      "id": "copa-america-2024",
+      "date": "2026-11-27",
+      "title": "COPA AMERICA 2024 IS HERE!",
+      "body": "NEW EVENT: THE REAL COPA AMERICA 2024. PICK YOUR NATION, GET THROUGH THE GROUPS, PLAY THE FINAL IN MIAMI. WIN IT AND THE SILVER CUP GOES IN YOUR TROPHY ROOM. COME AND TRY TO WIN IT!",
+      "image": "img/copa-america-2024-4003d2cc.png",
+      "buttons": [
+        {
+          "text": "SHARE THE GAME",
+          "go": "share"
+        }
+      ]
+    },
+    {
       "id": "team-logo-howto",
       "date": "2026-11-06",
       "title": "HOW TO ADD YOUR TEAM'S LOGO",
